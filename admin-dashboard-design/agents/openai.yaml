@@ -1,0 +1,4 @@
+interface:
+  display_name: "Admin Dashboard Design"
+  short_description: "Build accessible graphite-dark admin dashboards"
+  default_prompt: "Use $admin-dashboard-design to design or extend an administrator workspace with consistent visual and interaction patterns."
